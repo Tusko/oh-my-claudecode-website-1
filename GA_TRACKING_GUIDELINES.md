@@ -2,6 +2,15 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-14 1 New Resource
+
+**Version**: no new OMC release since v5.8.10 (stars 41,349 — fallbacks 41k / 41,000+ kept); Agentty still v0.4.15. **Hidden article count**: 252 → **253**.
+
+**New label** (same on EN and KO; hidden grid on EN, curated grid on KO):
+- `betterdesign_omc_install_modes_cost` — better-design.com "Oh My Claude Code: Install, Modes, Cost and Uninstall (2026)". About 2.4k words, published 2026-08-11 and updated 2026-12-10, checked on v5.8.10. It covers install and npm paths, config/state locations, autopilot vs ralph vs team, token cost, update and clean uninstall, safety, and native Claude Code vs OMC.
+
+**Rejected**: CSDN aicoding/damodev OMC tutorials (low-quality aggregator reposts); chenzhenyang.github.io (mirror of the docs); repodepot.quetzals.ai (directory listing); DEV "oh-my-zsh for Claude Code" (a different project). Every other hit (vibecodinghub, cmaven, ice-ice-bear, a2a-mcp, GPTers, brunch @ainote, rywalker, Yuki Furuta DEV, dedupedai DEV, chihhung handbook, weihaoqu wiki) is already on the site or was rejected earlier.
+
 ## 🆕 2026-12-09 1 Restored Resource
 
 **Version**: no new OMC release since v5.8.10 (stars 41,266 — fallbacks 41k / 41,000+ kept); Agentty still v0.4.15. **Hidden article count**: 251 → **252**.
