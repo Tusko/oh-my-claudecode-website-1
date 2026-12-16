@@ -2,6 +2,12 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-16 Agentty v0.4.16
+
+**Version**: no new OMC release since v5.8.10 (stars 41,370 — fallbacks 41k / 41,000+ kept). The Agentty badge moved v0.4.15 → **v0.4.16** (EN + KO). **Hidden article count**: unchanged at 253. No new GA labels.
+
+**Rejected**: claudecowork.im/resources/oh-my-claudecode (thin install listing, about 570 words); gist senrecep "Claude Code ↔ OpenCode setup" (a generic setup playbook, not about OMC); Medium @tentenco "Everything Claude Code" (a different project); hublens.pages.dev, skillselion, pkgstats, claudepluginhub forks (directories and mirrors); shipwithai.io toolkit (rejected before). Every other hit (agentkit.best, vibecodinghub, deepakkarkala, mcpmarket, omc.vibetip, GPTers ×2, cmaven, ice-ice-bear, a2a-mcp, rywalker, chihhung, weihaoqu) is already on the site or was rejected earlier.
+
 ## 🆕 2026-12-14 1 New Resource
 
 **Version**: no new OMC release since v5.8.10 (stars 41,349 — fallbacks 41k / 41,000+ kept); Agentty still v0.4.15. **Hidden article count**: 252 → **253**.
