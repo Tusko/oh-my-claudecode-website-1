@@ -2,6 +2,14 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-17 Sync to OMC v5.10.0
+
+**Version**: OMC v5.8.10 → **v5.10.0** (v5.9.0 and v5.10.0 were both released 2026-12-16). Updated the EN hero badge, the KO hero badge and the KO footer (stars 41,383; fallbacks 41k / 41,000+ kept). Agentty is still v0.4.16. Agent and skill directory counts are unchanged (19 / 86). **Hidden article count**: unchanged at 253. No new GA labels; the existing `hero_version_badge` / `ko_hero_version_badge` are reused.
+
+**New tagline**: "Simplified surface & deprecations · lighter Worker-run hooks · RALPLAN gate for ralph: · Lean in statechart" (KO translated). This covers v5.9.0, a simplification release with 239 PRs (deprecations listed in docs/MIGRATION.md, hooks run in the trusted Worker, colloquial autopilot/ultrathink triggers dropped, team/herdr fixes), and v5.10.0, which runs Lean inside the statechart command and fixes hooks.
+
+**Resources**: none added. No new articles were found; the search surfaced only release pages, newreleases.io, followagents.com (rejected before) and the outdated oh-my-claudecode.dev docs.
+
 ## 🆕 2026-12-16 Agentty v0.4.16
 
 **Version**: no new OMC release since v5.8.10 (stars 41,370 — fallbacks 41k / 41,000+ kept). The Agentty badge moved v0.4.15 → **v0.4.16** (EN + KO). **Hidden article count**: unchanged at 253. No new GA labels.
